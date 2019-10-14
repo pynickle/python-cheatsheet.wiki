@@ -2,7 +2,7 @@
 
 python-cheatsheet is focus on collecting all standard libraries of python. It depends on the latest [python official docs](#https://docs.python.org/3/library/index.html). Website for this repo is [here](#http://pythoncheatsheet.herokuapp.com/).
 
-It is mainly composed of python code and comments. All code is with command line prefix. But you can use GETREADME.py script in the repo to choose with or without command line prefix, Chinese or English.
+It is mainly composed of python code and comments. All code is with command line prefix. But you can use GETREADME.py script in the repo to choose with or without command line prefix, Chinese or English. You can find GETREADME.py both in the repo and in the release.
 
 If you want to make the code run on your own computer, you first need to clone the repo:
 
